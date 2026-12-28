@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "rebound",
+  "version": "2.2.0",
+  "name": "RE:BOUND - The Curse of Ten",
+  "description": "Ten lives. Every death changes the world.",
+  "environment": "*",
+  "entrypoints": { "main": ["dev.rebound.Rebound"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
